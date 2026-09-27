@@ -34,5 +34,5 @@ Currently supported Minecraft versions:
 - [Effects](Effects)
 - [Configuration](Configuration)
 - [Changelog](Changelog)
-- [Item Details](Item Details)
+- [Item Stats](Item Stats)
 - [Advancements](Advancements)
