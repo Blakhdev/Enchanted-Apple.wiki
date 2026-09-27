@@ -21,7 +21,7 @@ For the “green apple” reskin, there is a small cosmetic setting available if
 
 Enable Always Eat: Enabled by default.
 
-Regeneration can be set from 0 to 600 duration in seconds same as Resistance.
+The duration of Regeneration and Resistance can be set from 0 to 600 seconds.
 
 Stack Size can be changed from 1 to 64.
 
