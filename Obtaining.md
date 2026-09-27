@@ -1,0 +1,42 @@
+# Obtaining
+
+The Enchanted Apple cannot be crafted.
+
+There are several ways to obtain one in survival.
+
+## Generated Structures
+
+The Enchanted Apple can appear as loot in the following structures:
+
+| Structure | Approx. Loot Chance |
+|---|---:|
+| Desert Pyramid | ~18% |
+| Jungle Pyramid | ~20% |
+| Abandoned Mineshaft | ~10% |
+| Dungeon | ~15% |
+| Stronghold | ~2% |
+| Bonus Chest | ~3% |
+
+
+## Villager Trading
+
+Clerics can offer the Enchanted Apple as a random trade.
+
+The trade becomes available at **trade level 3**.
+
+Villager trading can be disabled in the mod configuration.
+
+See [Configuration](Configuration) for more information.
+
+## Witch Drops
+
+Witches have approximately an **8% chance** to drop an Enchanted Apple.
+
+## Leaf Drops
+
+There is also a very small chance for the Enchanted Apple to drop from leaves.
+
+| Leaves | Approx. Drop Chance |
+|---|---:|
+| Oak Leaves | ~0.03% |
+| Dark Oak Leaves | ~0.04% |
