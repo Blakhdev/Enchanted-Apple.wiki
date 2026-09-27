@@ -32,7 +32,7 @@ Starting with version 1.0.3, a few new achievements have been added.
 <img width="747" height="274" alt="Snímek obrazovky 2026-09-27 160115" src="https://github.com/user-attachments/assets/de3774c8-5aa0-41b2-baa7-c398d97a25c5" />
 
 <details>
-<summary>💡 Secret Advancements</summary>
+<summary>💡 Secret Advancements (If you don't want any spoilers and want to explore it on your own, don't view this)</summary>
 
 **FUN Advancements**
 
