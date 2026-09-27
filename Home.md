@@ -35,4 +35,4 @@ Currently supported Minecraft versions:
 - [Configuration](Configuration)
 - [Changelog](Changelog)
 - [Advancements](Advancements)
-- [Item Details](Item Details)
+- [Item Details](Item Stats)
