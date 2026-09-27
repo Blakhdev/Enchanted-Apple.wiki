@@ -29,7 +29,6 @@ Currently supported Minecraft versions:
 
 ## Navigation
 
-- [Getting Started](Getting-Started)
 - [Enchanted Apple](Enchanted-Apple)
 - [Obtaining](Obtaining)
 - [Effects](Effects)
