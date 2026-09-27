@@ -1,4 +1,4 @@
-# Item Details
+#Item Details
 
 _**Enchanted Apple**_ 
 
