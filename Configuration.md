@@ -35,7 +35,7 @@ Disabling this option removes the Enchanted Apple from Cleric trades.
 
 ## Configuration Files
 
-The configuration files is:
+The configuration files for now is:
 
 `enchantedapple-client.toml`
 `enchantedapple-common.toml`
