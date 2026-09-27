@@ -1,6 +1,6 @@
 # Advancements
 
-Starting with version 1.0.3, a few new achievements have been added.
+On version 1.0.3, a few new achievements have been added.
 
 **Main:**
 
