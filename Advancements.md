@@ -34,7 +34,7 @@ Starting with version 1.0.3, a few new achievements have been added.
 <details>
 <summary>💡 Secret Advancements</summary>
 
-# FUN Advancements
+**FUN Advancements**
 
  **Rename Enchanted Apples:**
 
