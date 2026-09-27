@@ -14,7 +14,7 @@ The mod is designed to give players another useful food item without making it c
 - Has a very rare chance to drop from certain leaves
 - Can be traded from Clerics
 - Grants Regeneration and Resistance effects
-- Includes a configuration options
+- Includes configuration options
 
 ## Supported Versions
 
