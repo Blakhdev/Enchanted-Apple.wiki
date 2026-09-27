@@ -36,14 +36,14 @@ Starting with version 1.0.3, a few new achievements have been added.
 
 # FUN Advancements
 
-## Rename Enchanted Apples:
+ **Rename Enchanted Apples:**
 
 <img width="403" height="301" alt="Snímek obrazovky 2026-09-27 160120" src="https://github.com/user-attachments/assets/b75dda13-cf1c-47f7-8cb4-c896b43e7f30" />
 
 <img width="533" height="208" alt="Snímek obrazovky 2026-09-27 160125" src="https://github.com/user-attachments/assets/594e30b0-2be1-4410-af0f-2a0ca288fe82" />
 
 
-## Spyglass at Enchanted Apple:
+**Spyglass at Enchanted Apple:**
 
 <img width="950" height="218" alt="Snímek obrazovky 2026-09-27 160131" src="https://github.com/user-attachments/assets/1c85727d-8720-4454-89e5-117f6b467068" />
 
