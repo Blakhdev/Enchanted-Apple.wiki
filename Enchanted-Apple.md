@@ -4,7 +4,7 @@ The **Enchanted Apple** is the main item added by this mod.
 
 It acts as a middle ground between the regular Apple and the Golden Apple, providing useful status effects.
 
-## Crafting
+## Crafting/Obtaining
 
 The Enchanted Apple **cannot be crafted**.
 
