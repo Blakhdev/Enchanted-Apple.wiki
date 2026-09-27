@@ -4,7 +4,7 @@ On upcomming version 1.0.3, a few new achievements have been added.
 
 **Main:**
 
-## Obtain and Enchanted Apple:
+## Obtain an Enchanted Apple:
 
 <img width="450" height="233" alt="Snímek obrazovky 2026-09-27 160043" src="https://github.com/user-attachments/assets/e13cb9b5-1e0d-4b25-9f2c-8dd62e64aac1" />
 
