@@ -28,7 +28,7 @@ The trade becomes available at **`trade level 3`**.
 
 Max Trade Uses: `3`,
 XP: `8`,
-Price Multiplayer: `0.01`
+Price Multiplayer: `0.01`.
 
 Villager trading can be disabled in the mod configuration.
 
