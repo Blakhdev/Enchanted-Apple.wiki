@@ -16,8 +16,8 @@ Eating an Enchanted Apple grants:
 
 | Effect | Level | Duration |
 |---|---:|---:|
-| Regeneration | I | 13 seconds |
-| Resistance | I | 8 seconds |
+| Regeneration | `I` | 13 seconds |
+| Resistance | `I` | 8 seconds |
 
 For more information, see [Effects](Effects).
 
@@ -30,4 +30,4 @@ The Enchanted Apple is available on:
 - Minecraft 1.20.3
 - Minecraft 1.20.4
 
-The mod currently requires **Forge**.
+The mod currently requires **`Forge`**.
