@@ -29,7 +29,7 @@
 - Swedish
 - Turkish
 - Ukrainian
-- Chinese (China)
+- Chinese
 
 
 **If you find an incorrect translation, please report it.**
