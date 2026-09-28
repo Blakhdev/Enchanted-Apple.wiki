@@ -25,6 +25,8 @@ The duration of Regeneration and Resistance can be set from 0 to 600 seconds.
 
 Stack Size can be changed from 1 to 64.
 
+64 is set by default.
+
 ## Villager Trading
 
 The trading option determines whether Clerics can offer the Enchanted Apple.
