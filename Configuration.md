@@ -29,7 +29,7 @@ Stack Size can be changed from 1 to 64.
 
 The trading option determines whether Clerics can offer the Enchanted Apple.
 
-**Default:** Disabled in version 1.0.3, in 1.0.2 Enabled by default
+**Default:** Disabled in version 1.0.3
 
 Disabling this option removes the Enchanted Apple from Cleric trades.
 
