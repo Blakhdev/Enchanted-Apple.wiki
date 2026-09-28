@@ -36,4 +36,4 @@ Currently supported Minecraft versions:
 - [Changelog](Changelog)
 - [Item Details](Item-Details)
 - [Advancements](Advancements)
-- [localization](Lang-List)
+- [Localization](Lang-List)
