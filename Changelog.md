@@ -15,3 +15,8 @@ Changed:
 
 Added:
 - Added an option to disable trading with villagers in the config
+
+# v1.0.1
+
+- Removed Farmer Trade
+- Slightly adjusted Cleric Trade
