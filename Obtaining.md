@@ -22,7 +22,7 @@ The Enchanted Apple can appear as loot in the following structures:
 
 Clerics can offer the Enchanted Apple as a random trade.
 
-The trade becomes available at **trade level 3**.
+The trade becomes available at **`trade level 3`**.
 
 Villager trading can be disabled in the mod configuration.
 
