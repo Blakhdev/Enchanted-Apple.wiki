@@ -27,7 +27,7 @@ In version 1.0.3, a few new advancements have been added.
 
 <img width="633" height="277" alt="Snímek obrazovky 2026-09-27 160103" src="https://github.com/user-attachments/assets/c1117380-b4f5-4847-b5b7-52904fcc5385" />
 
-## Eat an Enchanted Apple in all four Minecraft dimensions:
+## Eat an Enchanted Apple in all Minecraft dimensions:
 
 <img width="747" height="274" alt="Snímek obrazovky 2026-09-27 160115" src="https://github.com/user-attachments/assets/de3774c8-5aa0-41b2-baa7-c398d97a25c5" />
 
