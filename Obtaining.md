@@ -26,7 +26,7 @@ The trade becomes available at **`trade level 3`**.
 
 <img width="432" height="95" alt="Snímek obrazovky 2026-09-28 052613" src="https://github.com/user-attachments/assets/3aa685a8-cf8e-45ed-a350-8eb501dd2cef" />
 
-Max Trade Uses: 3
+Max Trade Uses: `3`
 
 Villager trading can be disabled in the mod configuration.
 
