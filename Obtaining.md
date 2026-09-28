@@ -36,7 +36,7 @@ See [Configuration](Configuration) for more information.
 
 ## Witch Drops
 
-Witches have approximately an **7% chance** to drop an Enchanted Apple.
+Witches have approximately an **`7%` chance** to drop an Enchanted Apple.
 
 ## Leaf Drops
 
