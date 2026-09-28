@@ -30,4 +30,4 @@ The Enchanted Apple is available on:
 - Minecraft 1.20.3
 - Minecraft 1.20.4
 
-The mod currently requires **Forge**. (For now 😶‍🌫️)
+The mod currently requires **Forge**.
