@@ -29,9 +29,7 @@
 - Swedish
 - Turkish
 - Ukrainian
-- Chinese (Switzerland)
 - Chinese (China)
-- Chinese (Hong Kong)
-- Chinese (Taiwan)
+
 
 **If you find an incorrect translation, please report it.**
