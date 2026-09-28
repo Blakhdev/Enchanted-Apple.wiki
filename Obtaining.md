@@ -30,7 +30,7 @@ See [Configuration](Configuration) for more information.
 
 ## Witch Drops
 
-Witches have approximately an **8% chance** to drop an Enchanted Apple.
+Witches have approximately an **7% chance** to drop an Enchanted Apple.
 
 ## Leaf Drops
 
@@ -38,5 +38,5 @@ There is also a very small chance for the Enchanted Apple to drop from leaves.
 
 | Leaves | Approx. Drop Chance |
 |---|---:|
-| Oak Leaves | ~0.03% |
-| Dark Oak Leaves | ~0.04% |
+| Oak Leaves | ~0.02% |
+| Dark Oak Leaves | ~0.03% |
