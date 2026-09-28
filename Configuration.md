@@ -4,26 +4,26 @@ Enchanted Apple includes a configuration option that allows you to control villa
 
 ## CLIENT
 
-Apple Glint
+**`Apple Glint`**
 **Default:** Enabled
 
 Tooltip & Tooltip colors:
-**Show Tooltip:** Disabled by default
+**`Show Tooltip`:** Disabled by default
 
 **The tooltip colors can be set separately in version 1.0.3.**
 
 Use Green Apple:
 
-For the “green apple” reskin, there is a small cosmetic setting available if you’d like to make it easier to distinguish from the regular apple.
+For the **`green apple`** reskin, there is a small cosmetic setting available if you’d like to make it easier to distinguish from the regular apple.
 
 
 ## COMMON
 
-Enable Always Eat: Enabled by default.
+**`Enable Always Eat`**: Enabled by default.
 
-The duration of Regeneration and Resistance can be set from 0 to 600 seconds.
+The duration of Regeneration and Resistance can be set from **`0`** to **`600`** seconds.
 
-Stack Size can be changed from 1 to 64.
+**`Stack Size`** can be changed from 1 to 64.
 
 64 is set by default.
 
