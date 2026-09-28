@@ -32,4 +32,4 @@
 - Chinese
 
 
-**If you find an incorrect translation, please report it.**
+_**If you find an incorrect translation, please report it.**_
