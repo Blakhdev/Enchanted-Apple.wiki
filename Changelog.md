@@ -1,4 +1,17 @@
-v1.0.2
+# v1.0.3
+
+Added:
+- Added  Always Eat and customized Stack Size to the config file
+- Added an option to switch the Enchanted Apple model to the Green Apple texture
+
+Changed:
+
+- Tooltip color can now be changed separately
+- Set Enable Village Trades to disabled by default
+
+
+
+# v1.0.2
 
 Added:
 - Added an option to disable trading with villagers in the config
