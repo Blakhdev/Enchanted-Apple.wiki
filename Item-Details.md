@@ -12,5 +12,5 @@ _**Enchanted Apple**_
 | Regeneration | `I` / 13 s     |
 | Resistance   | `I` / 8 s      |
 | Craftable    | No           |
-| Glint        | `Configurable` |
+| Glint        | Configurable |
 
