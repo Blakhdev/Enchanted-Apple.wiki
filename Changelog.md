@@ -1,13 +1,13 @@
 # v1.0.3
 
 Added:
-- Added  **Always Eat** and customized **Stack Size** to the config file
-- Added an option to switch the **Enchanted Apple** model to the **Green Apple** texture
+- Added  **`Always Eat`** and customized **`Stack Size`** to the config file
+- Added an option to switch the **Enchanted Apple** model to the **`Green Apple`** texture
 
 Changed:
 
 - Tooltip color can now be changed separately
-- Set **Enable Village Trades** to disabled by **default**
+- Set **`Enable Village Trades`** to disabled by **default**
 
 
 
