@@ -24,6 +24,9 @@ Clerics can offer the Enchanted Apple as a random trade.
 
 The trade becomes available at **`trade level 3`**.
 
+<img width="432" height="95" alt="Snímek obrazovky 2026-09-28 052613" src="https://github.com/user-attachments/assets/3aa685a8-cf8e-45ed-a350-8eb501dd2cef" />
+
+
 Villager trading can be disabled in the mod configuration.
 
 See [Configuration](Configuration) for more information.
