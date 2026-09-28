@@ -5,7 +5,7 @@ Enchanted Apple includes a configuration option that allows you to control villa
 ## CLIENT
 
 Apple Glint
-**Default:** Disabled
+**Default:** Enabled
 
 Tooltip & Tooltip colors:
 **Show Tooltip:** Disabled by default
