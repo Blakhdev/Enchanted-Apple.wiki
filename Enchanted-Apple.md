@@ -6,7 +6,7 @@ _Do not confuse with an Enchanted Golden Apple._
 
 It acts as a middle ground between the regular Apple and the Golden Apple, providing useful status effects.
 
-## Crafting/Obtaining
+## Obtaining
 
 The Enchanted Apple **cannot be crafted**.
 
