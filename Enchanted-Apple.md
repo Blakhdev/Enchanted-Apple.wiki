@@ -12,6 +12,8 @@ The Enchanted Apple **cannot be crafted**.
 
 It can only be obtained through world generation, mob drops, leaves, or villager trading.
 
+For more information, see [Obtaining](Obtaining).
+
 ## Effects
 
 Eating an Enchanted Apple grants:
