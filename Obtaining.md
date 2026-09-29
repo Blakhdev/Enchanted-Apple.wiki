@@ -8,7 +8,7 @@ There are several ways to obtain one in survival.
 
 The Enchanted Apple can appear as loot in the following structures:
 
-| Structure | Loot Chance |
+| Structure | Approx. Loot Chance |
 |---|---:|
 | Desert Pyramid | ~18% |
 | Jungle Pyramid | ~20% |
@@ -36,7 +36,7 @@ See [Configuration](Configuration) for more information.
 
 ## Witch Drops
 
-Witches have approximately an **`7%` chance** to drop an Enchanted Apple.
+Witches have approximately a **`7%` chance** to drop an Enchanted Apple.
 
 ## Leaf Drops
 
