@@ -40,7 +40,7 @@ Witches have approximately a **`7%` chance** to drop an Enchanted Apple.
 
 ## Leaf Drops
 
-There is also a very small chance for the Enchanted Apple to drop from leaves, if you feel lucky. 🍀
+There is also a very small chance for the Enchanted Apple to drop from leaves, if you feel lucky. _🍀_
 
 | Leaves | Drop Chance |
 |---|---:|
