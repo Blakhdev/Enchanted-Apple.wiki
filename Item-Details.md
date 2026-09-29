@@ -8,7 +8,7 @@ _**Enchanted Apple**_
 |--------------|--------------|
 | Hunger       | 4            |
 | Saturation   | 9.6          |
-| Stack size   | 1-64         |
+| Stack size   | 64         |
 | Regeneration | `I` / 13 s     |
 | Resistance   | `I` / 8 s      |
 | Craftable    | No           |
