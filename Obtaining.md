@@ -34,7 +34,7 @@ Villager trading can be disabled in the mod configuration.
 
 See [Configuration](Configuration) for more information.
 
-## Witch Drops
+## Witch Drop
 
 Witches have approximately a **`7%` chance** to drop an Enchanted Apple.
 
