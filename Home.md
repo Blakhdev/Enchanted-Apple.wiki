@@ -25,7 +25,7 @@ Currently supported Minecraft versions:
 - 1.20.3
 - 1.20.4
 
-**Mod Loader:** Forge
+**Mod Loader:** `Forge`
 
 ## Navigation
 
