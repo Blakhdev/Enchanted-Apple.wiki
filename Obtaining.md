@@ -8,7 +8,7 @@ There are several ways to obtain one in survival.
 
 The Enchanted Apple can appear as loot in the following structures:
 
-| Structure | Approx. Loot Chance |
+| Structure | Loot Chance |
 |---|---:|
 | Desert Pyramid | ~18% |
 | Jungle Pyramid | ~20% |
