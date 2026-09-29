@@ -12,7 +12,7 @@ The mod is designed to give players another useful food item without making it c
 - Can be found in several generated structures
 - Can be obtained from Witches
 - Has a very rare chance to drop from certain leaves
-- Can be traded from Clerics
+- Can optionally be traded from Clerics
 - Grants Regeneration and Resistance effects
 - Includes configuration options
 
