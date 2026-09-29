@@ -42,6 +42,5 @@ The configuration files are currently:
 `enchantedapple-client.toml`
 `enchantedapple-common.toml`
 
-The files are located for CurseForge in curseforge\minecraft\Instances\YourModpack\config, and for Modrinth: AppData\Roaming\ModrinthApp\profiles\YourModpack\config
 
 > Some changes to configuration may require restarting the game or server.
