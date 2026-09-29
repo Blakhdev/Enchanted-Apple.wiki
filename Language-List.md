@@ -1,6 +1,6 @@
 # Language List
 
-- Arabic (Saudi Arabia)
+- Arabic
 - Bulgarian
 - Czech
 - Danish
