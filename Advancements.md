@@ -32,7 +32,7 @@ In version 1.0.3, a few new advancements have been added.
 <img width="747" height="274" alt="Snímek obrazovky 2026-09-27 160115" src="https://github.com/user-attachments/assets/de3774c8-5aa0-41b2-baa7-c398d97a25c5" />
 
 <details>
-<summary>💡3 Secret Advancements (If you don't want any spoilers and want to experiment & explore it on your own, don't view this)</summary>
+<summary>💡3 Secret Advancements (If you don't want any spoilers and want to experiment & explore them on your own, don't view this)</summary>
 
 **FUN Advancements**
 
