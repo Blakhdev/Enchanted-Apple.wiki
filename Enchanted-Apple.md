@@ -27,7 +27,7 @@ For more information, see [Effects](Effects).
 
 ## Availability
 
-The Enchanted Apple is available on:
+The mod supports the following Minecraft versions:
 
 - Minecraft 1.20.1
 - Minecraft 1.20.2
