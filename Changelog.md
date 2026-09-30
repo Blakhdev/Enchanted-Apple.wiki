@@ -1,7 +1,7 @@
 # v1.0.3
 
 Added:
-- Added  **`Always Eat`** and customized **`Stack Size`** to the config file
+- Added `Always Eat` and `Stack Size` configuration options to the config file.
 - Added an option to switch the **Enchanted Apple** model to the **`Green Apple`** texture
 
 Changed:
