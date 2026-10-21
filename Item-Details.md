@@ -2,7 +2,9 @@
 
 _**Enchanted Apple**_ 
 
-<img width="128" height="128" alt="Enchanted-Apple-Icon-128x128" src="https://github.com/user-attachments/assets/861a00de-4d58-44d9-ba8e-943b57b6f52a" />
+<img width="128" height="128" alt="1efc7e2f-5f65-4ffe-9565-d5d1da00d840" src="https://github.com/user-attachments/assets/9a659ae6-cf27-42a9-a6d9-8d97dab78376" />
+
+
 
 | Attribute    | Value        |
 |--------------|--------------|
