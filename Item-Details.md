@@ -15,4 +15,5 @@ _**Enchanted Apple**_
 | Resistance   | `I` / 8 s      |
 | Craftable    | No           |
 | Glint        | Configurable |
+| Registry ID        | enchantedapple:enchanted_apple |
 
