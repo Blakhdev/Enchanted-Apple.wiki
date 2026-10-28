@@ -9,7 +9,7 @@ Enchanted Apple includes a configuration option that allows you to control villa
 
 Tooltip & Tooltip Colors: `Show Tooltip` - Disabled by default.
 
-**The tooltip colors can be set separately in version 1.0.3.**
+**The tooltip colors can be set separately by hex color code (e.g. #55FF55) in version 1.0.3.**
 
 Use Green Apple:
 
