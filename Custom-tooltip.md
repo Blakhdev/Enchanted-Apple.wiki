@@ -26,7 +26,18 @@ example:
 
 <img width="1150" height="68" alt="Snímek obrazovky 2026-10-29 172009" src="https://github.com/user-attachments/assets/c2759c71-908f-490d-adcd-ba2833133631" />
 
+<details>
+  <summary>Spoiler</summary>
+  
+<img width="606" height="291" alt="Snímek obrazovky 2026-10-29 205700" src="https://github.com/user-attachments/assets/804d177e-3d51-4a6b-b887-3b87d43092a8" />
 
+<img width="1243" height="89" alt="Snímek obrazovky 2026-10-29 205900" src="https://github.com/user-attachments/assets/0cb3e8f3-4118-4723-9b28-74e2b1dd79f8" />
+
+`§6✦ §lENCHANTED§r §6✦\n§dAncient Magic\n§c♥ §fRegeneration I §7(13s)\n§9⬡ §fResistance I §7(8s)`
+
+Custom tooltips are not dynamic; for example, if you set the resistance duration to 10 seconds, you must change the “`Custom tooltip`” setting from 8 seconds to 10 seconds.
+
+</details>
 
 # Formatting codes:
 
