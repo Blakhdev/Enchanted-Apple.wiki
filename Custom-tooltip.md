@@ -27,7 +27,7 @@ example:
 <img width="1150" height="68" alt="Snímek obrazovky 2026-10-29 172009" src="https://github.com/user-attachments/assets/c2759c71-908f-490d-adcd-ba2833133631" />
 
 <details>
-  <summary>Spoiler</summary>
+  <summary>View this for info</summary>
   
 <img width="606" height="291" alt="Snímek obrazovky 2026-10-29 205700" src="https://github.com/user-attachments/assets/804d177e-3d51-4a6b-b887-3b87d43092a8" />
 
