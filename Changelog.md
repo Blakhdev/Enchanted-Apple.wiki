@@ -1,3 +1,46 @@
+# v1.0.4
+
+Added:
+
+* Custom tooltip text 
+
+* Custom tooltip color
+
+Changed:
+
+* Effects duration from 600s to 300s
+
+* Bonus Chest chance from ~3% to ~10%
+
+***
+
+
+For multiple lines use \n for example: `Toolip text 1\nTooltip text 2\nTooltip text 3`
+
+<img width="451" height="285" alt="Snímek obrazovky 2026-10-29 000934" src="https://github.com/user-attachments/assets/999ed15b-b0b3-4fb6-a195-d6b63c27bc45" />
+
+
+For colored multiple lines use: `§6Toolip text 1\n§eTooltip text 2\n§7Tooltip text 3`
+
+<img width="449" height="286" alt="Snímek obrazovky 2026-10-29 000821" src="https://github.com/user-attachments/assets/d3e049d5-e1a9-4d34-8268-422034ee054b" />
+
+
+I recommend putting the paragraphs (§) directly in the config file, `enchantedapple-client.toml`.
+
+`[experimental]
+#Custom tooltip text for Enchanted Apple. Leave empty to show the default regeneration/resistance tooltip.
+#[Requires 'show tooltip on/true, to show custom tooltip']
+custom_tooltip = "§6Toolip text 1\n§eTooltip text 2\n§7Tooltip text 3"`
+
+Formatting codes:
+
+<img width="562" height="548" alt="Snímek obrazovky 2026-10-29 014605" src="https://github.com/user-attachments/assets/6a747bca-dd3a-42d3-bebc-6836ca36d4eb" />
+
+
+Image Source: [Minecraft wiki](https://minecraft.wiki/w/Formatting_codes)
+
+***
+
 # v1.0.3
 
 Added:
