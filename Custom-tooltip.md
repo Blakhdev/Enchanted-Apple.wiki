@@ -37,6 +37,7 @@ example:
 
 Custom tooltips are not dynamic; for example, if you set the resistance duration to 10 seconds, you must change the “`custom_tooltip`” text from 8 seconds to 10 seconds.
 
+example: 
 `§6✦ §lENCHANTED§r §6✦\n§dAncient Magic\n§c♥ §fRegeneration I §7(20s)\n§9🛡 §fResistance I §7(10s)`
 
 </details>
