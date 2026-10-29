@@ -37,3 +37,4 @@ Currently supported Minecraft versions:
 - [Item Details](Item-Details)
 - [Advancements](Advancements)
 - [Localization](Language-List)
+- [Custom tooltip – 1.0.4](Custom-tooltip)
