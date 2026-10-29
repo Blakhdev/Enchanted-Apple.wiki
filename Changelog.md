@@ -15,7 +15,7 @@ Changed:
 ***
 
 
-For multiple lines use \n for example: `Toolip text 1\nTooltip text 2\nTooltip text 3`
+For multiple lines use `\n` for example: `Toolip text 1\nTooltip text 2\nTooltip text 3`
 
 <img width="451" height="285" alt="Snímek obrazovky 2026-10-29 000934" src="https://github.com/user-attachments/assets/999ed15b-b0b3-4fb6-a195-d6b63c27bc45" />
 
