@@ -29,7 +29,13 @@ I recommend putting the paragraphs (§) directly in the config file, `enchanteda
 
 <img width="1174" height="67" alt="Snímek obrazovky 2026-10-29 001302" src="https://github.com/user-attachments/assets/8113c866-e46d-4800-8693-040df0e1069a" />
 
+<details>
+  <summary>Spoiler</summary>
+  
 _You won't be using any bad words there, right?_ 🥴
+
+</details>
+
 
 Formatting codes:
 
