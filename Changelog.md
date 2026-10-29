@@ -27,10 +27,8 @@ For colored multiple lines use: `§6Toolip text 1\n§eTooltip text 2\n§7Tooltip
 
 I recommend putting the paragraphs (§) directly in the config file, `enchantedapple-client.toml`.
 
-`[experimental]
-#Custom tooltip text for Enchanted Apple. Leave empty to show the default regeneration/resistance tooltip.
-#[Requires 'show tooltip on/true, to show custom tooltip']
-custom_tooltip = "§6Toolip text 1\n§eTooltip text 2\n§7Tooltip text 3"`
+<img width="1174" height="67" alt="Snímek obrazovky 2026-10-29 001302" src="https://github.com/user-attachments/assets/8113c866-e46d-4800-8693-040df0e1069a" />
+
 
 Formatting codes:
 
