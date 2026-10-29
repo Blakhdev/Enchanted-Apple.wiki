@@ -41,6 +41,9 @@ Formatting codes:
 
 <img width="562" height="548" alt="Snímek obrazovky 2026-10-29 014605" src="https://github.com/user-attachments/assets/6a747bca-dd3a-42d3-bebc-6836ca36d4eb" />
 
+<img width="147" height="212" alt="Snímek obrazovky 2026-10-29 032525" src="https://github.com/user-attachments/assets/c47398dd-e740-408f-970d-54a26cc2f94e" />
+
+
 
 Image Source: [Minecraft wiki](https://minecraft.wiki/w/Formatting_codes)
 
