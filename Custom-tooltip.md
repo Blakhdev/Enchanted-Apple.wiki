@@ -20,6 +20,7 @@ _You won't be using any bad words there, right?_ 🥴
 </details>
 
 # Special Characters:
+example:
 
 <img width="599" height="136" alt="Snímek obrazovky 2026-10-29 053542" src="https://github.com/user-attachments/assets/e79eb2a6-9200-4dfb-995b-8db9a06cb97c" />
 
