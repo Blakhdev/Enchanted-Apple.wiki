@@ -2,7 +2,7 @@
 
 The **Enchanted Apple** is the main item added by this mod.
 
-_Do not confuse it with an Enchanted Golden Apple._ 
+_Do not confuse it with an Enchanted Golden Apple._ 👽
 
 It acts as a middle ground between the regular Apple and the Golden Apple, providing useful status effects.
 
