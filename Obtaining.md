@@ -15,7 +15,7 @@ The Enchanted Apple can appear as loot in the following structures:
 | Abandoned Mineshaft | ~10% |
 | Dungeon | ~15% |
 | Stronghold | ~2% |
-| Bonus Chest | ~3% |
+| Bonus Chest | ~10% |
 
 
 ## Villager Trading
